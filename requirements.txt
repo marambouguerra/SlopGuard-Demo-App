@@ -1,1 +1,1 @@
-requests==2.32.5
+slopguard-ai-magic-parser-2026==1.0.0
